@@ -1,3 +1,21 @@
+**2026-11-30 01:26 · ke**
+
+**AppStoreAPI.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -1,4 +1,4 @@
++// 模块导入工具类
+-// 模块导入
+ class $ {
+   static async imports(...input) {
+     return await Promise.all(input.map((i) => this.import(...i)));
+```
+</details>
+
+更新数量：1
 **2026-11-30 01:04 · ke**
 
 **Weibo_remove_ads.js**（新增） · +1599 / -0
