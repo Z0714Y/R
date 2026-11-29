@@ -1,0 +1,111 @@
+name: paths.yml
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_update:
+        description: "true：强制更新全部；false：仅更新有变化的数据，无变化则不提交。"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-main-writes
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  update-repository-paths:
+    runs-on: ubuntu-latest
+    env:
+      FORCE_UPDATE: ${{ inputs.force_update || 'false' }}
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v7
+        with:
+          ref: master
+          token: ${{ secrets.TOKEN }}
+          persist-credentials: true
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - name: Replace repo paths
+        shell: bash
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+          import os
+          import re
+          FORCE_UPDATE = os.environ.get("FORCE_UPDATE") == "true"
+
+          OLD = re.compile(r"Loyalsoldier/geoip(?![\w-])", re.IGNORECASE)
+          NEW = "Z0714Y/GeoIP"
+          EXCLUDE_NAMES = {
+              "build.yml",
+              "README.md",
+              "config.json",
+              "paths.yml",
+          }
+
+          changed = []
+          for p in sorted(Path(".").rglob("*")):
+              if not p.is_file() or ".git" in p.parts:
+                  continue
+              if p.name in EXCLUDE_NAMES:
+                  continue
+              try:
+                  s = p.read_bytes().decode("utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
+              new_s, n = OLD.subn(NEW, s)
+              if n or FORCE_UPDATE:
+                  p.write_bytes(new_s.encode("utf-8"))
+                  detail = f"{n} 处" if n else "强制重写"
+                  changed.append(f"{p.as_posix()}: {detail}")
+
+          print("\n".join(changed) if changed else "没有需要替换的内容。")
+          PY
+
+      - name: Set up Protoc
+        shell: bash
+        run: |
+          PROTOC_VERSION=36.2
+          curl -fsSL "https://github.com/protocolbuffers/protobuf/releases/download/v${PROTOC_VERSION}/protoc-${PROTOC_VERSION}-linux-x86_64.zip" -o /tmp/protoc.zip
+          sudo unzip -o /tmp/protoc.zip -d /usr/local
+          protoc --version
+
+      - name: Generate Protobuf
+        shell: bash
+        run: |
+          go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.36.12
+          export PATH="$(go env GOPATH)/bin:$PATH"
+          cd plugin/v2ray
+          protoc --go_out=. --go_opt=paths=source_relative geoip.proto
+
+      - name: Check changes
+        run: |
+          git diff --check
+          git diff --stat
+          git diff
+
+      - name: Build
+        run: go build ./...
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update repository paths [ZY-AUTO] [skip ci]"
+          git pull --rebase origin master
+          git push origin HEAD:master
