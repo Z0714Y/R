@@ -1,5 +1,3 @@
-# 更新记录
-
 **2026-11-29 20:01 · D**
 
 **test.js**（修改） · +4887 / -403
@@ -8,8 +6,6 @@
 <summary>展开差异（+4887 / -403）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -1,430 +1,4914 @@
 -// Generated from modules/youtube/src/ and assets/; run npm run build --workspace youtube.
 -(() => {
@@ -5340,8 +5336,6 @@
 <summary>展开差异（+214 / -1701）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -1,354 +1,10 @@
 -// Build: bun run build youtube
 +// Generated from modules/youtube/src/ and assets/; run npm run build --workspace youtube.
@@ -7343,8 +7337,6 @@
 <summary>展开差异（+126 / -116）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -1,4 +1,4 @@
 -// Generated from modules/youtube/src/ and assets/; run npm run build --workspace youtube.
 +// Build: bun run build youtube
@@ -7896,8 +7888,6 @@
 <summary>展开差异（+1907 / -39）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -1,39 +1,1907 @@
 -if (/(?:answers|articles|pins)\/v\d\//.test(url)) {
 -  //回答页 /answers/v2/
@@ -9857,8 +9847,6 @@
 <summary>展开差异（+2 / -2）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -32,8 +32,8 @@
    delete t.related_queries;
    //投票横幅
@@ -9882,8 +9870,6 @@
 <summary>展开差异（+1 / -1）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -34,6 +34,6 @@
    delete t.topic;
    //送礼物
@@ -9904,8 +9890,6 @@
 <summary>展开差异（+38 / -5）</summary>
 
 ```diff
---- 旧版
-+++ 新版
 @@ -1,6 +1,39 @@
 -123456789 test
 -const a = b;
