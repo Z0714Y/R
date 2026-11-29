@@ -1,5 +1,26 @@
 # 更新记录
 
+**2026-11-29 19:25 · D**
+
+**test.js**（修改） · 新增 2 行 / 删除 2 行
+
+```diff
+--- 旧版
++++ 新版
+@@ -32,8 +32,8 @@
+   delete t.related_queries;
+   //投票横幅
+   delete t.topic;
+-  //送礼物
++  //送礼物 👌👌👌
+   delete t.gift_reward_info;
+-  //谢邀  右边的Tips
++  //谢邀 右边的Tips
+   o.endorsement && (o.endorsement = o.endorsement.filter((e) => (delete e.za, e.background_color?.group !== "MapHighlight")));
+ }
+```
+
+更新数量：1
 **2026-11-29 19:16 · D**
 
 **test.js**（修改） · 新增 1 行 / 删除 1 行
