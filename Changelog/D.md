@@ -4,6 +4,9 @@
 
 **test.js**（修改） · 新增 126 行 / 删除 116 行
 
+<details>
+<summary>展开差异（+126 / -116）</summary>
+
 ```diff
 --- 旧版
 +++ 新版
@@ -547,11 +550,15 @@
      "navigation/resolve_url": ["ResolveUrl", transformNavigation],
      browse: ["Browse", transformContent],
 ```
+</details>
 
 更新数量：1
 **2026-11-29 19:29 · D**
 
 **test.js**（修改） · 新增 1907 行 / 删除 39 行
+
+<details>
+<summary>展开差异（+1907 / -39）</summary>
 
 ```diff
 --- 旧版
@@ -2504,11 +2511,15 @@
 +  apiMain();
 +})();
 ```
+</details>
 
 更新数量：1
 **2026-11-29 19:25 · D**
 
 **test.js**（修改） · 新增 2 行 / 删除 2 行
+
+<details>
+<summary>展开差异（+2 / -2）</summary>
 
 ```diff
 --- 旧版
@@ -2525,11 +2536,15 @@
    o.endorsement && (o.endorsement = o.endorsement.filter((e) => (delete e.za, e.background_color?.group !== "MapHighlight")));
  }
 ```
+</details>
 
 更新数量：1
 **2026-11-29 19:16 · D**
 
 **test.js**（修改） · 新增 1 行 / 删除 1 行
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
 
 ```diff
 --- 旧版
@@ -2543,11 +2558,15 @@
    o.endorsement && (o.endorsement = o.endorsement.filter((e) => (delete e.za, e.background_color?.group !== "MapHighlight")));
  }
 ```
+</details>
 更新数量：1
 
 **2026-11-29 19:00 · D**
 
 **test.js**（修改） · 新增 38 行 / 删除 5 行
+
+<details>
+<summary>展开差异（+38 / -5）</summary>
 
 ```diff
 --- 旧版
@@ -2598,4 +2617,5 @@
 +  o.endorsement && (o.endorsement = o.endorsement.filter((e) => (delete e.za, e.background_color?.group !== "MapHighlight")));
  }
 ```
+</details>
 更新数量：1
