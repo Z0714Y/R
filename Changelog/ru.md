@@ -1,3 +1,22 @@
+**2026-11-30 01:26 · ru**
+
+**amap.js**（修改） · +2 / -1
+
+<details>
+<summary>展开差异（+2 / -1）</summary>
+
+```diff
+@@ -1,4 +1,5 @@
++// 2026-07-21 17:50
++
+-// 2026-07-21 17:
+ const url = $request.url;
+ if (!$response.body) $done({});
+ let obj = JSON.parse($response.body);
+```
+</details>
+
+更新数量：1
 **2026-11-30 01:04 · ru**
 
 **youtube_gholts.lpx**（新增） · +33 / -0
