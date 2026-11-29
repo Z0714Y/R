@@ -57,3 +57,24 @@
 ```
 
 更新数量：1
+
+## 2026-11-29 19:16
+### D · test.js · 修改
+
+新增 1 行 · 删除 1 行
+
+```diff
+--- 旧版
++++ 新版
+@@ -34,6 +34,6 @@
+   delete t.topic;
+   //送礼物
+   delete t.gift_reward_info;
+-  //谢邀 右边的Tips
++  //谢邀  右边的Tips
+   o.endorsement && (o.endorsement = o.endorsement.filter((e) => (delete e.za, e.background_color?.group !== "MapHighlight")));
+ }
+```
+
+
+更新数量：1
