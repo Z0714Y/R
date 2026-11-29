@@ -1,0 +1,267 @@
+name: build.yml
+
+on:
+  workflow_dispatch:
+    inputs:
+      force_update:
+        description: "true：强制更新全部；false：仅更新有变化的数据，无变化则不提交。"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 21 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-main-writes
+  queue: max
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    env:
+      FORCE_UPDATE: ${{ inputs.force_update || 'false' }}
+
+    steps:
+      - name: Checkout codebase
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: ./go.mod
+          cache-dependency-path: ./go.sum
+
+      - name: Set variables
+        shell: bash
+        run: |
+          BUILD_TIME=$(TZ=Asia/Shanghai date +%Y%m%d%H%M)
+          echo "TAG_NAME=${BUILD_TIME}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_ENV"
+          echo "RELEASE_NAME=${BUILD_TIME}" >> "$GITHUB_ENV"
+
+      - name: Download GeoLite2 databases
+        env:
+          TOKEN: ${{ secrets.TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+
+          download() {
+            local path="$1"
+            local file="$2"
+            local url="https://api.github.com/repos/Z0714Y/Y/contents/${path}?ref=main"
+            local tmp="./output/${file}.tmp"
+            local http_code=""
+            local downloaded=false
+
+            echo "Downloading: $file"
+
+            if [[ -n "${TOKEN:-}" ]]; then
+              if http_code=$(curl -fLsS \
+                --retry 3 \
+                --retry-delay 2 \
+                --connect-timeout 20 \
+                --max-time 600 \
+                -H "Authorization: Bearer ${TOKEN}" \
+                -H "Accept: application/vnd.github.raw+json" \
+                -H "X-GitHub-Api-Version: 2022-11-28" \
+                -o "$tmp" \
+                -w "%{http_code}" \
+                "$url"); then
+
+                if [[ -s "$tmp" ]]; then
+                  downloaded=true
+                  echo "$file HTTP=$http_code (authenticated)"
+                fi
+              else
+                echo "Authenticated download failed: HTTP=${http_code:-unknown}"
+              fi
+            fi
+
+            if [[ "$downloaded" != true ]]; then
+              rm -f "$tmp"
+              echo "Trying anonymous download: $file"
+
+              if ! http_code=$(curl -fLsS \
+                --retry 3 \
+                --retry-delay 2 \
+                --connect-timeout 20 \
+                --max-time 600 \
+                -H "Accept: application/vnd.github.raw+json" \
+                -H "X-GitHub-Api-Version: 2022-11-28" \
+                -o "$tmp" \
+                -w "%{http_code}" \
+                "$url"); then
+                echo "Download failed: $file HTTP=${http_code:-unknown}"
+                rm -f "$tmp"
+                return 1
+              fi
+
+              if [[ ! -s "$tmp" ]]; then
+                echo "Error: Downloaded file is empty: $file"
+                rm -f "$tmp"
+                return 1
+              fi
+
+              echo "$file HTTP=$http_code (anonymous)"
+            fi
+
+            mv "$tmp" "./output/$file"
+            test -s "./output/$file"
+          }
+
+          download "Maxmind/GeoLite2-ASN.tar.gz" "GeoLite2-ASN.tar.gz"
+          download "Maxmind/GeoLite2-Country.tar.gz" "GeoLite2-Country.tar.gz"
+          download "Maxmind/GeoLite2-Country-CSV.zip" "GeoLite2-Country-CSV.zip"
+
+          echo "Checking archive integrity..."
+
+          tar -tzf ./output/GeoLite2-ASN.tar.gz > /dev/null
+          tar -tzf ./output/GeoLite2-Country.tar.gz > /dev/null
+
+          unzip -tq ./output/GeoLite2-Country-CSV.zip
+
+          echo "Download results:"
+          ls -lh ./output
+
+      - name: Prepare GeoLite2 databases
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          cp ./output/{*.gz,*.zip} ./
+
+          unzip GeoLite2-Country-CSV.zip
+
+          tar -xvzf GeoLite2-Country.tar.gz
+          tar -xvzf GeoLite2-ASN.tar.gz
+
+          cp GeoLite2-Country_*/*.mmdb ./output/
+          cp GeoLite2-ASN_*/*.mmdb ./output/
+
+
+          mkdir -p geolite2
+          cp GeoLite2-Country-CSV_*/GeoLite2-Country-Locations-en.csv ./geolite2/
+          cp GeoLite2-Country-CSV_*/GeoLite2-Country-Blocks-IPv4.csv ./geolite2/
+          cp GeoLite2-Country-CSV_*/GeoLite2-Country-Blocks-IPv6.csv ./geolite2/
+
+      - name: Build geoip files
+        shell: bash
+        run: |
+          set -euo pipefail
+          go build -o GeoIP ./
+          ./GeoIP convert -c ./config.json
+
+          test -s ./output/GeoLite2-ASN.mmdb
+          mv ./output/GeoLite2-ASN.mmdb ./output/asn.mmdb
+
+      - name: Verify mmdb files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd ./output
+
+          go install -v github.com/maxmind/mmdbverify@latest
+
+          shopt -s nullglob
+          files=( *.mmdb )
+
+          if (( ${#files[@]} == 0 )); then
+            echo "Error: No MMDB files found."
+            exit 1
+          fi
+
+          for name in "${files[@]}"; do
+            "$(go env GOPATH)/bin/mmdbverify" -file "$name"
+          done
+
+      - name: Keep required files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd output
+
+          find . -type f \
+            ! -name "cn.mmdb" \
+            ! -name "asn.mmdb" \
+            -delete
+
+      - name: Check release changes
+        id: release_changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          changed=true
+
+          if [[ "$FORCE_UPDATE" != "true" ]] && git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}.git" release >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch release "https://github.com/${GITHUB_REPOSITORY}.git" "$RUNNER_TEMP/current-release"
+            if diff -qr --exclude=.git "$RUNNER_TEMP/current-release" output; then
+              changed=false
+            fi
+          fi
+
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          echo "Release assets changed: $changed"
+
+      - name: Git push assets to "release" branch
+        if: steps.release_changes.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd output
+
+          git init
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -b release
+          git add -A
+          git commit -m "${{ env.RELEASE_NAME }}"
+
+          git remote add geoip "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}"
+          git push -f -u geoip release
+
+      - name: Purge jsdelivr CDN
+        if: steps.release_changes.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd output
+
+          for file in *; do
+            [[ -f "$file" ]] || continue
+            curl -fsS \
+              --retry 3 \
+              --retry-delay 2 \
+              --connect-timeout 20 \
+              --max-time 120 \
+              "https://purge.jsdelivr.net/gh/${{ github.repository }}@release/${file}"
+            echo "Purged: $file"
+          done
+
+      - name: Remove some files to avoid publishing to GitHub release
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          rm -rf ./output/*.{gz,zip}
+          rm -rf ./output/GeoLite2-*.csv
+          rm -rf ./output/GeoLite2-Country.mmdb
+          rm -rf ./output/{clash,dat,mrs,nginx,srs,surge,text}
+
+      - name: Upload files to GitHub release
+        if: steps.release_changes.outputs.changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "${{ env.TAG_NAME }}" \
+            --title "${{ env.RELEASE_NAME }}" \
+            ./output/*
