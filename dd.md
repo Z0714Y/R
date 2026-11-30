@@ -1,3 +1,42 @@
+**2026-11-30 12:40 · dd**
+
+**12306.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -5,7 +5,7 @@
+ > 微信账号：墨鱼手记
+ > 更新时间：2024-08-24
+ > 通知频道：https://t.me/ddgksf2021
++> 特别提醒：如需转载请注明出处，谢谢合作！
+-> 特别提醒：如需转载请注明出处，
+ > 脚本说明：目前脚本是最简洁也是最完美的了（低调使用），Enjoy！
+ > 使用说明：请在本地添加分流 host, ad.12306.cn, direct
+ 
+```
+</details>
+
+**60s.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -4,7 +4,7 @@
+ * @Author            ddgksf2013
+ * @TgChannel         https://t.me/ddgksf2021
+ * @WechatID          墨鱼手记
++* @UpdateTime        2025-03-17
+-* @UpdateTime        2025-03
+ * @ScriptFunction    快速浏览今天世界新闻
+ * @ScriptURL         https://github.com/ddgksf2013/Scripts/raw/master/60s.js
+ * ==/UserScript==
+```
+</details>
+
+更新数量：2
 **2026-11-30 12:23 · dd**
 
 **Weibo.conf**（无变化） · +0 / -0
