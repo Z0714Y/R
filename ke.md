@@ -1,3 +1,23 @@
+**2026-11-30 12:40 · ke**
+
+**12306_remove_ads.js**（修改） · +2 / -1
+
+<details>
+<summary>展开差异（+2 / -1）</summary>
+
+```diff
+@@ -1,5 +1,6 @@
+ /*
++引用地址https://raw.githubusercontent.com/RuCu6/QuanX/main/Scripts/header.js
++*/
+-
+ // 2024-11-24 18:15
+ 
+ const url = $request.url;
+```
+</details>
+
+更新数量：1
 **2026-11-30 12:23 · ke**
 
 **Weibo_remove_ads.js**（无变化） · +0 / -0
