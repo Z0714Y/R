@@ -1,3 +1,32 @@
+**2026-11-30 12:50 · te**
+
+**testA.js**（修改） · +0 / -1
+
+<details>
+<summary>展开差异（+0 / -1）</summary>
+
+```diff
+@@ -1,3 +1,2 @@
+ const 2 = {};
+ const 3 = {};
+-12345
+```
+</details>
+
+**testB.js**（修改） · +0 / -1
+
+<details>
+<summary>展开差异（+0 / -1）</summary>
+
+```diff
+@@ -1,3 +1,2 @@
+ const 55 = {};
+ const 6 = {};
+-12345
+```
+</details>
+
+更新数量：2
 **2026-11-30 12:23 · te**
 
 **testA.js**（修改） · +1 / -1
