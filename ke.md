@@ -1,3 +1,27 @@
+**2026-11-30 13:09 · ke**
+
+**Weibo_remove_ads.js**（修改） · +4 / -1
+
+<details>
+<summary>展开差异（+4 / -1）</summary>
+
+```diff
+@@ -5,7 +5,10 @@
+ 
+ const url = $request.url;
+ if (!$response) $done({});
++if (!$response.body) $done({});
++let body = $response.body;
++
++// 微博详情页菜单配置
+-if (!$response.body) $done({});// 微博详情页菜单配置
+ const itemMenusConfig = {
+   creatortypeask: false, // 转发任务
+   mblog_menus_apeal: true, // 申诉
+```
+</details>
+
+更新数量：1
 **2026-11-30 12:50 · ke**
 
 **Zhihu_remove_ads.js**（修改） · +1 / -1
