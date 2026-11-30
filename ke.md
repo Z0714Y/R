@@ -41,42 +41,42 @@
 记录数量：19
 **2026-11-30 07:52 · ke**
 
-**Weibo_remove_ads.js**（无变化）
+**Weibo_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Bilibili_proto_response_kokoryh.js**（无变化）
+**Bilibili_proto_response_kokoryh.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Bilibili_proto_request_kokoryh.js**（无变化）
+**Bilibili_proto_request_kokoryh.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**12306_remove_ads.js**（无变化）
+**12306_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**AppStoreAPI.js**（无变化）
+**AppStoreAPI.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**IPATool.Installer.js**（无变化）
+**IPATool.Installer.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**IThome_remove_ads.js**（无变化）
+**IThome_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**YouTube_remove_ads_response.js**（无变化）
+**YouTube_remove_ads_response.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Soul_remove_ads.js**（无变化）
+**Soul_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**BaiduSearchHomePage_remove_ads.js**（无变化）
+**BaiduSearchHomePage_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**NodeLinkCheck.js**（无变化）
+**NodeLinkCheck.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Amap_remove_ads.lpx**（无变化）
+**Amap_remove_ads.lpx**（无变化） · +0 / -0（历史记录无差异数据）
 
-**NetworkEntryAndExitQueries.js**（无变化）
+**NetworkEntryAndExitQueries.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**LocationDetection.js**（无变化）
+**LocationDetection.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**SodaMusic_remove_ads.js**（无变化）
+**SodaMusic_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Taobao_remove_ads.js**（无变化）
+**Taobao_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**NeteaseCloudMusic_remove_ads.js**（无变化）
+**NeteaseCloudMusic_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**RedPaper_remove_ads.js**（无变化）
+**RedPaper_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
-**Zhihu_remove_ads.js**（无变化）
+**Zhihu_remove_ads.js**（无变化） · +0 / -0（历史记录无差异数据）
 
 记录数量：19
