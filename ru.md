@@ -1,3 +1,38 @@
+**2026-11-30 12:40 · ru**
+
+**amap.lpx**（修改） · +2 / -1
+
+<details>
+<summary>展开差异（+2 / -1）</summary>
+
+```diff
+@@ -1,5 +1,6 @@
+ #!name=高德地图
++#!desc=缺德地图有治了。
++#!author=RuCu6[https://github.com/RuCu6], kokoryh[https://github.com/kokoryh]
+-#!desc=缺德地图有治了。hor=RuCu6[https://github.com/RuCu6], kokoryh[https://github.com/kokoryh]
+ #!icon=https://rucu6.pages.dev/Icons/app/amap.png
+ #!date=2026-08-30 10:10
+ #!loon_version=3.5.1(978)
+```
+</details>
+
+**bilibili.json.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -1,4 +1,4 @@
++// 2026-06-19 16:00
+-
+ 
+ const url = $request.url;
+ if (!$response.body) $done({});
+```
+</details>
+
+更新数量：2
 **2026-11-30 12:23 · ru**
 
 **youtube_gholts.lpx**（无变化） · +0 / -0
