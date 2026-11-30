@@ -1,3 +1,42 @@
+**2026-11-30 12:50 · ru**
+
+**weibo.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -3,7 +3,7 @@
+ const url = $request.url;
+ if (!$response) $done({});
+ if (!$response.body) $done({});
++let body = $response.body;
+-
+ 
+ // 微博详情页菜单配置
+ const itemMenusConfig = {
+```
+</details>
+
+**zhihu.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -1,7 +1,7 @@
+ // 2024-10-28 01:35
+ 
+ if (!$response.body) $done({});
++const url = $request.url;
+-const url =
+ let obj = JSON.parse($response.body);
+ 
+ if (url.includes("/answers/v2/") || url.includes("/articles/v2/")) {
+```
+</details>
+
+更新数量：2
 **2026-11-30 12:40 · ru**
 
 **amap.lpx**（修改） · +2 / -1
