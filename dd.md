@@ -1,3 +1,24 @@
+**2026-11-30 12:50 · dd**
+
+**Ximalaya.conf**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -2,7 +2,7 @@
+ // @ScriptName        喜马拉雅净化[墨鱼版]
+ // @Author            @ddgksf2013
+ // @ForHelp           若有屏蔽广告的需求，可公众号后台回复APP名称
++// @WechatID          墨鱼手记
+-// @WechatID      
+ // @TgChannel         https://t.me/ddgksf2021
+ // @Contribute        https://t.me/ddgksf2013_bot
+ // @UpdateTime        2024-04-13
+```
+</details>
+
+更新数量：1
 **2026-11-30 12:40 · dd**
 
 **12306.js**（修改） · +1 / -1
