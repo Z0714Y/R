@@ -1,3 +1,24 @@
+**2026-11-30 12:50 · ke**
+
+**Zhihu_remove_ads.js**（修改） · +1 / -1
+
+<details>
+<summary>展开差异（+1 / -1）</summary>
+
+```diff
+@@ -1,7 +1,7 @@
+ /*
+ 引用地址https://raw.githubusercontent.com/RuCu6/QuanX/main/Scripts/zhihu.js
+ */
++// 2024-10-28 01:35
+-// 
+ 
+ if (!$response.body) $done({});
+ const url = $request.url;
+```
+</details>
+
+更新数量：1
 **2026-11-30 12:40 · ke**
 
 **12306_remove_ads.js**（修改） · +2 / -1
