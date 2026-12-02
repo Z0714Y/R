@@ -1,16 +1,15 @@
 # NAME: Proxy.txt
 # AUTHOR: Z0714Y
 # REPO: https://github.com/Z0714Y/Y
-# UPDATED: 2026-12-02 17:38:45
+# UPDATED: 2026-12-02 17:48:56
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 37043
+# DOMAIN-SUFFIX: 37042
 # DOMAIN-KEYWORD: 45
 # IP-CIDR: 14
 # IP-CIDR6: 6
 # IP-ASN: 5
-# ADDED: 113
-# REMOVED: 9
-# TOTAL: 37116
+# REMOVED: 1
+# TOTAL: 37115
 
 # 自定义代理规则  42条
 DOMAIN-SUFFIX,anti-ad.net
@@ -158,7 +157,7 @@ DOMAIN-SUFFIX,unsplash.com
 # DOMAIN-KEYWORD,whatsapp
 # DOMAIN-KEYWORD,youtube
 
-# GFWList + GreatFire + Telegram CIDR  37007条
+# GFWList + GreatFire + Telegram CIDR  37006条
 DOMAIN-SUFFIX,4.gp
 DOMAIN-SUFFIX,7g.tv
 DOMAIN-SUFFIX,15.ai
@@ -31420,7 +31419,6 @@ DOMAIN-SUFFIX,tntmature.com
 DOMAIN-SUFFIX,togayther.com
 DOMAIN-SUFFIX,tokenford.com
 DOMAIN-SUFFIX,tokenfree.dev
-DOMAIN-SUFFIX,tokenplus.app
 DOMAIN-SUFFIX,tokopedia.com
 DOMAIN-SUFFIX,tokyo-247.com
 DOMAIN-SUFFIX,tokyo-247.net
