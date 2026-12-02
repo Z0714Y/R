@@ -1,7 +1,7 @@
 # NAME: Direct.txt
 # AUTHOR: Z0714Y
 # REPO: https://github.com/Z0714Y/Y
-# UPDATED: 2026-12-02 16:08:06
+# UPDATED: 2026-12-02 17:52:28
 # DOMAIN: 22
 # DOMAIN-SUFFIX: 6777
 # DOMAIN-KEYWORD: 20
@@ -9,7 +9,8 @@
 # IP-CIDR6: 4
 # GEOIP: 1
 # URL-REGEX: 3
-# ADDED: 9
+# ADDED: 1
+# REMOVED: 1
 # TOTAL: 6852
 
 # Apple  22条
@@ -6870,6 +6871,6 @@ DOMAIN-SUFFIX,ztna-dingtalk.com
 DOMAIN-SUFFIX,ziroomapartment.com
 URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::[0-9]+)?(?:[/?#]|$)
 URL-REGEX,^https?://[^/?#]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::[0-9]+)?(?:[/?#]|$)
-URL-REGEX,^https?://[^/?#]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::[0-9]+)?(?:[/?#]|$)
+URL-REGEX,^https?://[^/?#]*(?:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top))(?::[0-9]+)?(?:[/?#]|$)
 
 GEOIP,CN
