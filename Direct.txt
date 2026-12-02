@@ -1,16 +1,16 @@
 # NAME: Direct.txt
 # AUTHOR: Z0714Y
 # REPO: https://github.com/Z0714Y/Y
-# UPDATED: 2026-12-02 00:22:48
+# UPDATED: 2026-12-02 16:08:06
 # DOMAIN: 22
-# DOMAIN-SUFFIX: 6768
+# DOMAIN-SUFFIX: 6777
 # DOMAIN-KEYWORD: 20
 # IP-CIDR: 25
 # IP-CIDR6: 4
 # GEOIP: 1
 # URL-REGEX: 3
-# ADDED: 59
-# TOTAL: 6843
+# ADDED: 9
+# TOTAL: 6852
 
 # Apple  22条
 DOMAIN-SUFFIX,apple.co
@@ -101,7 +101,7 @@ IP-CIDR6,fc00::/7
 IP-CIDR6,fe80::/10
 IP-CIDR6,ff00::/8
 
-# v2fly + BlackMatrix7  6760条
+# v2fly + BlackMatrix7  6769条
 DOMAIN,api.blipsandchitz.me
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
@@ -1062,6 +1062,7 @@ DOMAIN-SUFFIX,bishijie.com
 DOMAIN-SUFFIX,bitecoin.com
 DOMAIN-SUFFIX,biyehome.net
 DOMAIN-SUFFIX,bjcathay.com
+DOMAIN-SUFFIX,bjsubway.com
 DOMAIN-SUFFIX,blogjava.net
 DOMAIN-SUFFIX,bluepoch.com
 DOMAIN-SUFFIX,bpgslbcn.com
@@ -2576,6 +2577,7 @@ DOMAIN-SUFFIX,gtja.com
 DOMAIN-SUFFIX,gxxw.com
 DOMAIN-SUFFIX,gztv.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gandi.net
 DOMAIN-SUFFIX,ganji.com
 DOMAIN-SUFFIX,gaode.com
@@ -2613,12 +2615,14 @@ DOMAIN-SUFFIX,gvgoo.com
 DOMAIN-SUFFIX,gxxmt.com
 DOMAIN-SUFFIX,gzasc.com
 DOMAIN-SUFFIX,gzcqs.com
+DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gamepp.com
 DOMAIN-SUFFIX,gaodun.com
 DOMAIN-SUFFIX,gaokao.com
 DOMAIN-SUFFIX,garmin.com
 DOMAIN-SUFFIX,gcores.com
 DOMAIN-SUFFIX,gdjdxy.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,gezida.com
@@ -2729,6 +2733,7 @@ DOMAIN-SUFFIX,greenxiazai.com
 DOMAIN-SUFFIX,guazistatic.com
 DOMAIN-SUFFIX,guoxuedashi.com
 DOMAIN-SUFFIX,guzhangting.com
+DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,ganjistatic1.com
 DOMAIN-SUFFIX,gazellegames.net
 DOMAIN-SUFFIX,gcloudcstest.com
@@ -4006,6 +4011,7 @@ DOMAIN-SUFFIX,lenovoimage.com
 DOMAIN-SUFFIX,liangxinyao.com
 DOMAIN-SUFFIX,lianlianpay.com
 DOMAIN-SUFFIX,liaoxuefeng.com
+DOMAIN-SUFFIX,lingnanpass.com
 DOMAIN-SUFFIX,lingshoujia.com
 DOMAIN-SUFFIX,lingxigames.com
 DOMAIN-SUFFIX,livesaascdn.com
@@ -4946,6 +4952,7 @@ DOMAIN-SUFFIX,stcn.com
 DOMAIN-SUFFIX,stzy.com
 DOMAIN-SUFFIX,szfw.org
 DOMAIN-SUFFIX,szhk.com
+DOMAIN-SUFFIX,szmc.net
 DOMAIN-SUFFIX,seeed.cc
 DOMAIN-SUFFIX,sfcar.hk
 DOMAIN-SUFFIX,shimo.im
@@ -5183,6 +5190,7 @@ DOMAIN-SUFFIX,shinescan.tech
 DOMAIN-SUFFIX,sf-express.com
 DOMAIN-SUFFIX,shanghairc.com
 DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shobserver.com
 DOMAIN-SUFFIX,shouqianba.com
 DOMAIN-SUFFIX,shoutanjjj.com
@@ -6625,6 +6633,7 @@ DOMAIN-SUFFIX,yingjia360.com
 DOMAIN-SUFFIX,yinhang123.net
 DOMAIN-SUFFIX,youkuhonor.com
 DOMAIN-SUFFIX,youxiputao.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,ytoexpress.com
 DOMAIN-SUFFIX,ytoholding.com
 DOMAIN-SUFFIX,yuanqidesk.com
