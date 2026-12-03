@@ -1,3 +1,51 @@
+**2026-12-04 04:57 · ru**
+
+**bilibili.json.js**（修改） · +7 / -5
+
+<details>
+<summary>展开差异（+7 / -5）</summary>
+
+```diff
+@@ -1,4 +1,4 @@
++// 2026-12-03 20:41
+-// 2026-12-02 05:36
+ 
+ const url = $request.url;
+ let optimizeCdn = false;
+@@ -260,11 +260,12 @@
+     return uri;
+   }
+   if (!preload?.dash) return uri;
++  const P2P_HOSTS = ["upos-sz-mirror14b.bilivideo.com"];
++  const P2P_HOST_SUFFIXES = [".mountaintoys.cn"];
+-  const PCDN_HOSTS = ["upos-sz-mirror14b.bilivideo.com"];
+   const PCDN_OS = ["mcdn", "302ppio", "bcache"];
++  const MIRROR_REGEX = /^https?:\/\/(?:upos-\w+-(?!302)[^/]+|(?:upos|proxy)-tf-[^/]+)\.(?:bilivideo|akamaized)\.(?:com|net)\/upgcxcode/;
+-  const MIRROR_REGEX = /^https?:\/\/(?:upos-\w+-(?!302)\w+|(?:upos|proxy)-tf-[^/]+)\.(?:bilivideo|akamaized)\.(?:com|net)\/upgcxcode/;
+   const MCDN_REGEX = /^https?:\/\/(?:(?:\d{1,3}\.){3}\d{1,3}|[^/]+\.mcdn\.bilivideo\.(?:cn|com|net))(?::\d{1,5})?\/v\d\/resource/;
++  const MIRROR_HOST_TO_REWRITE_REGEX = /^upos-\w+-mirror(?!cos|ali)/;
+-  const MIRROR_HOST_TO_REWRITE_REGEX = /^upos-\w+-mirror(?!cos|ali|akam)/;
+   const PRIORITY = {
+     MIRROR: 1,
+     PCDN: 2,
+@@ -276,11 +277,12 @@
+   function classify(u) {
+     if (u.pathname.startsWith("/upgcxcode/")) {
+       const os = u.searchParams.get("os") || "";
++      if (P2P_HOSTS.includes(u.hostname) || PCDN_OS.includes(os)) return "PCDN";
+-      if (PCDN_HOSTS.includes(u.hostname) || PCDN_OS.includes(os)) return "PCDN";
+       if (MIRROR_REGEX.test(u.href)) return u.hostname.includes("mirror") ? "MIRROR" : "OS";
+       return "PCDN";
+     }
+     if (MCDN_REGEX.test(u.href)) return "MCDN";
++    if (P2P_HOST_SUFFIXES.some((suffix) => u.hostname.endsWith(suffix)) && u.pathname.startsWith("/v1/resource/")) return "MCDN";
+     return "UNKNOWN";
+   }
+ 
+```
+</details>
+
+更新数量：1
 **2026-12-02 09:10 · ru**
 
 **response_gholts.js**（修改） · +181 / -14
