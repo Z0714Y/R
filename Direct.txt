@@ -1,19 +1,19 @@
 # NAME: Direct.txt
 # AUTHOR: Z0714Y
 # REPO: https://github.com/Z0714Y/Y
-# UPDATED: 2026-12-02 17:52:28
+# UPDATED: 2026-12-03 22:22:31
 # DOMAIN: 22
-# DOMAIN-SUFFIX: 6777
+# DOMAIN-SUFFIX: 6789
 # DOMAIN-KEYWORD: 20
 # IP-CIDR: 25
-# IP-CIDR6: 4
+# IP-CIDR6: 6
 # GEOIP: 1
 # URL-REGEX: 3
-# ADDED: 1
+# ADDED: 15
 # REMOVED: 1
-# TOTAL: 6852
+# TOTAL: 6866
 
-# Apple  22条
+# Apple  24条
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.news
@@ -36,6 +36,8 @@ IP-CIDR,144.178.48.0/20
 IP-CIDR,192.35.50.0/24
 IP-CIDR,198.183.17.0/24
 IP-CIDR,205.180.175.0/24
+IP-CIDR6,2620:149:af1::10/128
+IP-CIDR6,2620:149:af6::10/128
 
 # Others  37条
 DOMAIN-SUFFIX,appraven.net
@@ -102,7 +104,7 @@ IP-CIDR6,fc00::/7
 IP-CIDR6,fe80::/10
 IP-CIDR6,ff00::/8
 
-# v2fly + BlackMatrix7  6769条
+# v2fly + BlackMatrix7  6781条
 DOMAIN,api.blipsandchitz.me
 DOMAIN,analytics.strava.com
 DOMAIN,blzddist1-a.akamaihd.net
@@ -310,6 +312,7 @@ DOMAIN-SUFFIX,95508.com
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,95516.net
 DOMAIN-SUFFIX,95588.com
+DOMAIN-SUFFIX,96225.com
 DOMAIN-SUFFIX,97973.com
 DOMAIN-SUFFIX,99166.com
 DOMAIN-SUFFIX,2dfire.com
@@ -1527,6 +1530,7 @@ DOMAIN-SUFFIX,ctcdnov.net
 DOMAIN-SUFFIX,ctexcel.com
 DOMAIN-SUFFIX,ctovcdn.com
 DOMAIN-SUFFIX,ctvpost.com
+DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cztvcdn.com
 DOMAIN-SUFFIX,chaoxing.cc
@@ -2348,6 +2352,7 @@ DOMAIN-SUFFIX,fqjob.net
 DOMAIN-SUFFIX,frdic.com
 DOMAIN-SUFFIX,fuwai.com
 DOMAIN-SUFFIX,fyeds.com
+DOMAIN-SUFFIX,fzmtr.com
 DOMAIN-SUFFIX,fzwqq.com
 DOMAIN-SUFFIX,fliggy.hk
 DOMAIN-SUFFIX,faceu.mobi
@@ -2368,6 +2373,7 @@ DOMAIN-SUFFIX,flxdns.com
 DOMAIN-SUFFIX,flycua.com
 DOMAIN-SUFFIX,flyert.com
 DOMAIN-SUFFIX,fm3838.com
+DOMAIN-SUFFIX,fmetro.net
 DOMAIN-SUFFIX,fofuai.com
 DOMAIN-SUFFIX,fsfund.com
 DOMAIN-SUFFIX,fspcdn.com
@@ -2617,6 +2623,7 @@ DOMAIN-SUFFIX,gxxmt.com
 DOMAIN-SUFFIX,gzasc.com
 DOMAIN-SUFFIX,gzcqs.com
 DOMAIN-SUFFIX,gzmtr.com
+DOMAIN-SUFFIX,gzyct.com
 DOMAIN-SUFFIX,gamepp.com
 DOMAIN-SUFFIX,gaodun.com
 DOMAIN-SUFFIX,gaokao.com
@@ -2829,6 +2836,7 @@ DOMAIN-SUFFIX,heytap.com
 DOMAIN-SUFFIX,heytea.com
 DOMAIN-SUFFIX,hikiot.com
 DOMAIN-SUFFIX,hlzqgs.com
+DOMAIN-SUFFIX,hmhpay.com
 DOMAIN-SUFFIX,hnapay.com
 DOMAIN-SUFFIX,hnbntv.com
 DOMAIN-SUFFIX,hnlshm.com
@@ -2893,6 +2901,8 @@ DOMAIN-SUFFIX,hupucdn.com
 DOMAIN-SUFFIX,hwastro.com
 DOMAIN-SUFFIX,hxfy888.com
 DOMAIN-SUFFIX,hybiome.com
+DOMAIN-SUFFIX,hzmetro.com
+DOMAIN-SUFFIX,hzmetro.net
 DOMAIN-SUFFIX,hackhome.com
 DOMAIN-SUFFIX,haidilao.com
 DOMAIN-SUFFIX,hailuoai.com
@@ -3118,6 +3128,7 @@ DOMAIN-SUFFIX,icbc.co.id
 DOMAIN-SUFFIX,icbc.co.jp
 DOMAIN-SUFFIX,icbc.co.kr
 DOMAIN-SUFFIX,icbc.co.nl
+DOMAIN-SUFFIX,i-amtr.com
 DOMAIN-SUFFIX,ibaotu.com
 DOMAIN-SUFFIX,icbcit.com
 DOMAIN-SUFFIX,icbcmy.com
@@ -5149,6 +5160,7 @@ DOMAIN-SUFFIX,superlib.net
 DOMAIN-SUFFIX,supermap.com
 DOMAIN-SUFFIX,sxcxldjy.com
 DOMAIN-SUFFIX,syxlgame.com
+DOMAIN-SUFFIX,szlhtram.com
 DOMAIN-SUFFIX,seclab.online
 DOMAIN-SUFFIX,sanguosha.com
 DOMAIN-SUFFIX,sanweihou.com
@@ -6205,7 +6217,6 @@ DOMAIN-SUFFIX,windowsupdate.microsoft.com
 DOMAIN-SUFFIX,xd.com
 DOMAIN-SUFFIX,xcz.im
 DOMAIN-SUFFIX,xn0.cc
-DOMAIN-SUFFIX,xihuan
 DOMAIN-SUFFIX,xin.xin
 DOMAIN-SUFFIX,xkw.com
 DOMAIN-SUFFIX,xzw.com
@@ -6266,6 +6277,7 @@ DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
 DOMAIN-SUFFIX,xiucai.com
 DOMAIN-SUFFIX,xmcimg.com
+DOMAIN-SUFFIX,xmgdjt.net
 DOMAIN-SUFFIX,xpccdn.com
 DOMAIN-SUFFIX,xqymuy.com
 DOMAIN-SUFFIX,xsa239.com
@@ -6304,6 +6316,7 @@ DOMAIN-SUFFIX,xindong.com
 DOMAIN-SUFFIX,xinwuji.com
 DOMAIN-SUFFIX,xitong8.com
 DOMAIN-SUFFIX,xiumius.com
+DOMAIN-SUFFIX,xmecard.com
 DOMAIN-SUFFIX,xmhouse.com
 DOMAIN-SUFFIX,xoyocdn.com
 DOMAIN-SUFFIX,xqfunds.com
@@ -6428,6 +6441,7 @@ DOMAIN-SUFFIX,xinhuashudian.com
 DOMAIN-SUFFIX,xiangrikuisite.com
 DOMAIN-SUFFIX,xiaoxiongxitong.com
 DOMAIN-SUFFIX,xiaoyuankousuan.com
+DOMAIN-SUFFIX,xn--ces58mzziik1c.com
 DOMAIN-SUFFIX,xiangrikuijianzhan.com
 DOMAIN-SUFFIX,yun
 DOMAIN-SUFFIX,ym.run
