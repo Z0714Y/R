@@ -1,0 +1,175 @@
+
+# > Apple
+DOMAIN,advertising.apple.com,REJECT-NO-DROP
+DOMAIN,api-adservices.apple.com,REJECT-NO-DROP
+DOMAIN,apple.comscoreresearch.com,REJECT-NO-DROP
+DOMAIN,banners.itunes.apple.com,REJECT-NO-DROP
+DOMAIN,books-analytics-events.apple.com,REJECT-NO-DROP
+DOMAIN,fides-pol.apple.com,REJECT-NO-DROP
+DOMAIN,iadcontent.apple.com,REJECT-NO-DROP
+DOMAIN,iadmoo.apple.com,REJECT-NO-DROP
+DOMAIN,iadworkbench.apple.com,REJECT-NO-DROP
+DOMAIN,metrics.icloud.com,REJECT-NO-DROP
+DOMAIN,metrics.mzstatic.com,REJECT-NO-DROP
+DOMAIN,notes-analytics-events.apple.com,REJECT-NO-DROP
+DOMAIN,odm.app-ads-services.com,REJECT-NO-DROP
+DOMAIN,prd-usw2-requestattribution-iad.apple.com,REJECT-NO-DROP
+DOMAIN,qwapi.apple.com,REJECT-NO-DROP
+DOMAIN,securemetrics.apple.com,REJECT-NO-DROP
+DOMAIN,weather-analytics-events.apple.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,advp.apple.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,iad-apple.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,iad.apple.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,iadsdk.apple.com,REJECT-NO-DROP
+DOMAIN-SUFFIX,qwapi.com,REJECT-NO-DROP
+
+# > Tencent
+# DOMAIN,ads.privacy.qq.com,REJECT
+DOMAIN,adsmind.gdtimg.com,REJECT
+DOMAIN,adsmind.ugdtimg.com,REJECT
+DOMAIN,h.trace.qq.com,REJECT
+DOMAIN,huatuocode.huatuo.qq.com,REJECT
+DOMAIN,info4.video.qq.com,REJECT
+DOMAIN,info6.video.qq.com,REJECT
+DOMAIN,ios.bugly.qq.com,REJECT
+DOMAIN,ios.video.mpush.qq.com,REJECT
+DOMAIN,otheve.beacon.qq.com,REJECT
+DOMAIN,pgdt.gtimg.cn,REJECT
+DOMAIN,pgdt.ugdtimg.com,REJECT
+DOMAIN,pro.bugly.qq.com,REJECT
+DOMAIN,public.gdtimg.com,REJECT
+DOMAIN,qzs.gdtimg.com,REJECT
+DOMAIN,qzs.qq.com,REJECT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,sdkconfig.video.qq.com,REJECT
+DOMAIN,sdkreport.e.qq.com,REJECT
+DOMAIN,stat.y.qq.com,REJECT
+DOMAIN,stat6.y.qq.com,REJECT
+DOMAIN,tangram.e.qq.com,REJECT
+DOMAIN,tdid.m.qq.com,REJECT
+DOMAIN,tmead.y.qq.com,REJECT
+DOMAIN,tmeadbak.y.qq.com,REJECT
+DOMAIN,tmeadcomm.y.qq.com,REJECT
+DOMAIN,tpns.qq.com,REJECT
+DOMAIN,tpstelemetry.tencent.com,REJECT
+DOMAIN,wup.imtt.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,imtmp.net,REJECT
+DOMAIN-SUFFIX,l.qq.com,REJECT
+DOMAIN-KEYWORD,ad.hunyuan.tencent.com,REJECT
+DOMAIN-KEYWORD,trace.qq.com,REJECT
+DOMAIN-KEYWORD,trace.video.qq.com,REJECT
+IP-CIDR,47.110.187.87/32,REJECT
+
+# > Google
+DOMAIN,ads.google.cn,REJECT
+DOMAIN,adsense.google.cn,REJECT
+DOMAIN,app-analytics-services.com,REJECT
+DOMAIN,app-measurement.com,REJECT
+DOMAIN,afs.googlesyndication.com,REJECT
+DOMAIN,click.googleanalytics.com,REJECT
+DOMAIN,crashlyticsreports-pa.googleapis.com,REJECT
+DOMAIN,firebaselogging-pa.googleapis.com,REJECT
+DOMAIN,fundingchoicesmessages.google.com,REJECT
+DOMAIN,pagead2.googlesyndication-cn.com,REJECT
+DOMAIN,pagead2.googlesyndication.com,REJECT
+DOMAIN,safebrowsing.googleapis.com,REJECT
+DOMAIN,tpc.googlesyndication-cn.com,REJECT
+DOMAIN,tpc.googlesyndication.com,REJECT
+DOMAIN-SUFFIX,google-analytics.com,REJECT
+DOMAIN-SUFFIX,googleadsserving.cn,REJECT
+DOMAIN-SUFFIX,googletagservices-cn.com,REJECT
+DOMAIN-KEYWORD,doubleclick,REJECT
+
+# > Microsoft
+DOMAIN-SUFFIX,adnxs.com,REJECT
+
+# > Umeng
+DOMAIN,cnlogs.umeng.com,REJECT
+DOMAIN-KEYWORD,umeng,REJECT
+
+# > Xunlei
+DOMAIN,mercury-gateway.ixiaochuan.cn,REJECT
+DOMAIN-SUFFIX,adukwai.com,REJECT
+
+# > Meitu
+DOMAIN,adui.tg.meitu.com,REJECT
+
+# > Shuzilm
+DOMAIN-SUFFIX,shuzilm.cn,REJECT
+
+# > Amazon
+DOMAIN-SUFFIX,ads.amazon.com,REJECT
+DOMAIN-SUFFIX,advertising.amazon.com,REJECT
+
+# > Wanka
+DOMAIN,wkanx.com,REJECT
+
+# > Youdao
+DOMAIN,ad-sdk-config.youdao.com,REJECT
+
+# > Miaozhen
+DOMAIN-SUFFIX,miaozhen.com,REJECT
+
+# > Adjust
+DOMAIN-KEYWORD,adjust,REJECT
+
+# > General Ads
+DOMAIN-KEYWORD,adservice,REJECT
+
+# > Kuaishou
+DOMAIN,apidns-js.kwd.inkuai.com,REJECT
+DOMAIN,apidns.kwd.inkuai.com,REJECT
+DOMAIN-SUFFIX,adkwai.com,REJECT
+DOMAIN-SUFFIX,adukwai.com,REJECT
+DOMAIN-SUFFIX,e.kuaishou.cn,REJECT
+DOMAIN-SUFFIX,e.kuaishou.com,REJECT
+DOMAIN-SUFFIX,gifshow.com,REJECT
+
+# > Jiguang
+DOMAIN-SUFFIX,jiguang.cn,REJECT
+DOMAIN-KEYWORD,jiguang.,REJECT
+DOMAIN-KEYWORD,jpush.,REJECT
+
+# > Alibabs
+DOMAIN,adashbc.ut.taobao.com,REJECT
+DOMAIN,adashx.m.taobao.com,REJECT
+DOMAIN,adashxgc.ut.taobao.com,REJECT
+DOMAIN,adtrack.qianwen.com,REJECT
+DOMAIN,baichuan-sdk.alicdn.com,REJECT
+DOMAIN,ems.youku.com,REJECT
+DOMAIN,et.tanx.com,REJECT
+DOMAIN,iyes.youku.com,REJECT
+DOMAIN,sdk-config.tanx.com,REJECT
+DOMAIN,userlink.alicdn.com,REJECT
+
+# > JD
+DOMAIN,dg.k.jd.com,REJECT
+DOMAIN,kepler.jd.com,REJECT
+DOMAIN,knicks.jd.com,REJECT
+
+# > WiFi Master Key
+DOMAIN-SUFFIX,aishuttler.com,REJECT
+
+# > MissAV
+DOMAIN,creative.myavlive.com,REJECT
+DOMAIN-SUFFIX,trackwilltrk.com,REJECT
+DOMAIN-SUFFIX,tsyndicate.com,REJECT
+
+# > Other Ads
+DOMAIN,api.shanghailingye.cn,REJECT
+DOMAIN,sdk-track.66mobi.com,REJECT
+DOMAIN-SUFFIX,event.adparticle.com,REJECT
+DOMAIN-SUFFIX,fancyapi.com,REJECT
+DOMAIN-SUFFIX,fancydsp.com,REJECT
+DOMAIN-SUFFIX,statisticslinks.com,REJECT
+DOMAIN-KEYWORD,adx-,REJECT
+DOMAIN-KEYWORD,adx.,REJECT
+
+# > HTTPDNS
+DOMAIN-KEYWORD,httpdns,REJECT
+DOMAIN-KEYWORD,httpsdns,REJECT
+USER-AGENT,"Httpdns*",REJECT
+USER-AGENT,"Httpsdns*",REJECT
+USER-AGENT,"httpdns*",REJECT
+USER-AGENT,"httpsdns*",REJECT
