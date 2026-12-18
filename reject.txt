@@ -1,3 +1,4 @@
+#!name = reject
 
 # > Apple
 DOMAIN,advertising.apple.com,REJECT-NO-DROP
