@@ -24,7 +24,6 @@ DOMAIN-SUFFIX,iadsdk.apple.com,REJECT-NO-DROP
 DOMAIN-SUFFIX,qwapi.com,REJECT-NO-DROP
 
 # > Tencent
-# DOMAIN,ads.privacy.qq.com,REJECT
 DOMAIN,adsmind.gdtimg.com,REJECT
 DOMAIN,adsmind.ugdtimg.com,REJECT
 DOMAIN,h.trace.qq.com,REJECT
@@ -114,9 +113,6 @@ DOMAIN-SUFFIX,miaozhen.com,REJECT
 # > Adjust
 DOMAIN-KEYWORD,adjust,REJECT
 
-# > General Ads
-DOMAIN-KEYWORD,adservice,REJECT
-
 # > Kuaishou
 DOMAIN,apidns-js.kwd.inkuai.com,REJECT
 DOMAIN,apidns.kwd.inkuai.com,REJECT
@@ -156,6 +152,14 @@ DOMAIN,creative.myavlive.com,REJECT
 DOMAIN-SUFFIX,trackwilltrk.com,REJECT
 DOMAIN-SUFFIX,tsyndicate.com,REJECT
 
+# > HTTPDNS
+DOMAIN-KEYWORD,httpdns,REJECT
+DOMAIN-KEYWORD,httpsdns,REJECT
+USER-AGENT,"Httpdns*",REJECT
+USER-AGENT,"Httpsdns*",REJECT
+USER-AGENT,"httpdns*",REJECT
+USER-AGENT,"httpsdns*",REJECT
+
 # > Other Ads
 DOMAIN,api.shanghailingye.cn,REJECT
 DOMAIN,sdk-track.66mobi.com,REJECT
@@ -165,11 +169,4 @@ DOMAIN-SUFFIX,fancydsp.com,REJECT
 DOMAIN-SUFFIX,statisticslinks.com,REJECT
 DOMAIN-KEYWORD,adx-,REJECT
 DOMAIN-KEYWORD,adx.,REJECT
-
-# > HTTPDNS
-DOMAIN-KEYWORD,httpdns,REJECT
-DOMAIN-KEYWORD,httpsdns,REJECT
-USER-AGENT,"Httpdns*",REJECT
-USER-AGENT,"Httpsdns*",REJECT
-USER-AGENT,"httpdns*",REJECT
-USER-AGENT,"httpsdns*",REJECT
+DOMAIN-KEYWORD,adservice,REJECT
