@@ -1,6 +1,7 @@
 #!name = reject
 #!date = 2026-03-23 11:20:00
 
+[Rule]
 # > Apple
 DOMAIN,advertising.apple.com,REJECT-NO-DROP
 DOMAIN,api-adservices.apple.com,REJECT-NO-DROP
